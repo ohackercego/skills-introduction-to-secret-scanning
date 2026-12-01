@@ -1,20 +1,16 @@
-# Congratulations! :tada:
+# Introduction to Secret Scanning
 
-<img src="https://octodex.github.com/images/welcometocat.png" align="right" height="250px" />
+<img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
 
-Yay **azurejoga** you finished the exercise! Nice work :tada:
+Hey **ohackercego**!
 
-If you would like to retrace your steps, you can always revisit the exercise.
+Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
 
-[![](https://img.shields.io/badge/Return%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/azurejoga/skills-introduction-to-secret-scanning/issues/1)
+Remember, it's self-paced so feel fee to take a break! ☕️
 
-> [!TIP]
-> Mona won't grade you this time! 😉
+[![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/ohackercego/skills-introduction-to-secret-scanning/issues/1)
 
+---
 
-### Craving more? :raising_hand:
-
-Did you enjoy this practical style of learning? There's no better way to learn than building things, right?!
-
-Let's keep the momentum going! Head over to [GitHub Skills](https://skills.github.com) catalog to find another hands-on exercise. :rocket:
+&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
 
